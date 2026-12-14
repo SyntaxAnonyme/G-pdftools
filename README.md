@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="img/logo.png" alt="G-PDFtools logo" width="120">
+<img src="/logo.png" alt="G-PDFtools logo" width="120">
 
 # G-PDFtools
 
