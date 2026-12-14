@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="SyntaxAnonyme">
+  <title>G-PDFtools | Free PDF Tools Online</title>
+  <meta name="description" content="Merge, split, compress, convert, rotate, watermark and edit PDF files online for free. Your files stay in your browser.">
+  <meta property="og:title" content="G-PDFtools | Free PDF Tools Online">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="img/favicon.ico">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <a class="brand" href="#home">
+      <img src="img/logo.png" alt="G-PDFtools" width="56" height="56">
+      <span>G-<b>PDF</b>tools</span>
+    </a>
+    <nav>
+      <a href="#home">All tools</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Home: tools list -->
+    <section id="home-view">
+      <div class="intro">
+        <h1>Every PDF tool you need, right in your browser</h1>
+        <p>Merge, split, compress, convert and edit your documents for free. No sign-up, and your files are never uploaded to a server.</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filter tools">
+        <button type="button" class="active" data-filter="all">All</button>
+        <button type="button" data-filter="organize">Organize PDF</button>
+        <button type="button" data-filter="optimize">Optimize PDF</button>
+        <button type="button" data-filter="convert">Convert PDF</button>
+        <button type="button" data-filter="edit">Edit</button>
+      </div>
+
+      <div class="tool-grid">
+        <a class="tool-card" href="#merge-pdf" data-category="organize">
+          <img src="img/pdf-icon.png" alt="" width="34" height="34">
+          <h3>Merge PDF</h3>
+          <p>Combine PDFs in the order you want with the easiest PDF merger available.</p>
+        </a>
+        <a class="tool-card" href="#split-pdf" data-category="organize">
+          <img src="img/pdf-icon.png" alt="" width="34" height="34">
+          <h3>Split PDF</h3>
+          <p>Separate one page or a whole set for easy conversion into independent PDF files.</p>
+        </a>
+        <a class="tool-card" href="#compress-pdf" data-category="optimize">
+          <img src="img/pdf-icon.png" alt="" width="34" height="34">
+          <h3>Compress PDF</h3>
+          <p>Reduce file size while keeping your pages sharp and readable.</p>
+        </a>
+        <a class="tool-card" href="#organize-pdf" data-category="organize">
+          <img src="img/pdf-icon.png" alt="" width="34" height="34">
+          <h3>Organize PDF</h3>
+          <p>Sort or delete pages in your PDF file, or add new ones at your convenience.</p>
+        </a>
+        <a class="tool-card" href="#pdf-to-word" data-category="convert">
+          <img src="img/pdf-icon.png" alt="" width="34" height="34">
+          <h3>PDF to Word</h3>
+          <p>Easily convert your PDF files into editable DOCX documents.</p>
+        </a>
+        <a class="tool-card" href="#pdf-to-powerpoint" data-category="convert">
+          <img src="img/pdf-icon.png" alt="" width="34" height="34">
+          <h3>PDF to PowerPoint</h3>
+          <p>Turn your PDF files into PPTX slideshows.</p>
+        </a>
+        <a class="tool-card" href="#pdf-to-excel" data-category="convert">
+          <img src="img/pdf-icon.png" alt="" width="34" height="34">
+          <h3>PDF to Excel</h3>
+          <p>Pull data straight from PDFs into Excel spreadsheets in seconds.</p>
+        </a>
+        <a class="tool-card" href="#word-to-pdf" data-category="convert">
+          <img src="img/pdf-icon.png" alt="" width="34" height="34">
+          <h3>Word to PDF</h3>
+          <p>Make DOCX files easy to read by converting them to PDF.</p>
+        </a>
+        <a class="tool-card" href="#powerpoint-to-pdf" data-category="convert">
+          <img src="img/pdf-icon.png" alt="" width="34" height="34">
+          <h3>PowerPoint to PDF</h3>
+          <p>Make PPTX slideshows easy to view by converting to PDF.</p>
+        </a>
+        <a class="tool-card" href="#excel-to-pdf" data-category="convert">
+          <img src="img/pdf-icon.png" alt="" width="34" height="34">
+          <h3>Excel to PDF</h3>
+          <p>Make XLSX spreadsheets easy to read by converting them to PDF.</p>
+        </a>
+        <a class="tool-card" href="#pdf-to-jpg" data-category="convert">
+          <img src="img/pdf-icon.png" alt="" width="34" height="34">
+          <h3>PDF to JPG</h3>
+          <p>Convert each PDF page into a JPG image.</p>
+        </a>
+        <a class="tool-card" href="#jpg-to-pdf" data-category="convert">
+          <img src="img/pdf-icon.png" alt="" width="34" height="34">
+          <h3>JPG to PDF</h3>
+          <p>Convert JPG images to PDF in seconds. Adjust orientation and margins.</p>
+        </a>
+        <a class="tool-card" href="#edit-pdf" data-category="edit">
+          <img src="img/pdf-icon.png" alt="" width="34" height="34">
+          <h3>Edit PDF</h3>
+          <p>Add text, images, shapes or freehand annotations to your PDF documents.</p>
+        </a>
+        <a class="tool-card" href="#watermark-pdf" data-category="edit">
+          <img src="img/pdf-icon.png" alt="" width="34" height="34">
+          <h3>Watermark</h3>
+          <p>Stamp text over your PDF. Choose size, transparency and position.</p>
+        </a>
+        <a class="tool-card" href="#rotate-pdf" data-category="edit">
+          <img src="img/pdf-icon.png" alt="" width="34" height="34">
+          <h3>Rotate PDF</h3>
+          <p>Rotate every page or only the pages you choose.</p>
+        </a>
+        <a class="tool-card" href="#page-numbers" data-category="edit">
+          <img src="img/pdf-icon.png" alt="" width="34" height="34">
+          <h3>Page numbers</h3>
+          <p>Add page numbers to PDFs. Choose the position and starting number.</p>
+        </a>
+        <a class="tool-card" href="#ocr-pdf" data-category="optimize">
+          <img src="img/pdf-icon.png" alt="" width="34" height="34">
+          <h3>OCR PDF</h3>
+          <p>Convert scanned PDFs into searchable documents.</p>
+        </a>
+        <a class="tool-card" href="#remove-background" data-category="edit">
+          <img src="img/pdf-icon.png" alt="" width="34" height="34">
+          <h3>Remove Background</h3>
+          <p>Remove the background from your photos and get a transparent PNG.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- Tool workspace -->
+    <section id="tool-view" hidden>
+      <a class="back-link" href="#home">&larr; All tools</a>
+      <h1 id="tool-title"></h1>
+      <p id="tool-description"></p>
+
+      <label class="dropzone" id="dropzone">
+        <input type="file" id="file-input" hidden>
+        <img src="img/pdf-icon.png" alt="" width="52" height="52">
+        <span class="button">Choose files</span>
+        <span class="hint" id="dropzone-hint"></span>
+      </label>
+
+      <div id="workspace" hidden>
+        <ul id="file-list"></ul>
+        <div id="preview"></div>
+        <form id="options"></form>
+        <div class="actions">
+          <button type="button" class="button" id="run-button"></button>
+          <button type="button" class="button secondary" id="reset-button">Start over</button>
+        </div>
+      </div>
+
+      <div id="status" role="status" aria-live="polite"></div>
+      <div id="results"></div>
+    </section>
+    <!-- About -->
+    <section class="info-page" id="about" hidden>
+      <header>
+        <h1>About Us</h1>
+        <p class="lead">Powerful document tools, crafted with care and open to everyone.</p>
+      </header>
+
+      <article>
+        <h2>Who we are</h2>
+        <p>G-PDFtools is a free online workspace for your documents. It brings together the tools you need to merge, split, compress, convert and edit PDF files in one clean and simple place.</p>
+      </article>
+
+      <article>
+        <h2>Our vision</h2>
+        <p>We believe that great tools should be fast, elegant and accessible to all. No accounts, no installation and no unnecessary steps: you choose a file and get your result.</p>
+      </article>
+
+      <article>
+        <h2>Privacy by design</h2>
+        <p>Your documents belong to you. Every file is processed directly inside your browser and is never uploaded to our servers.</p>
+      </article>
+
+      <article>
+        <h2>The creator</h2>
+        <p>G-PDFtools was designed and developed by <strong>SyntaxAnonyme</strong>, a web developer with a passion for clean code, thoughtful design and technology that makes everyday work easier.</p>
+      </article>
+    </section>
+
+    <!-- Contact -->
+    <section class="info-page" id="contact" hidden>
+      <header>
+        <h1>Contact Us</h1>
+        <p class="lead">Every great product grows through conversation. We would be delighted to hear from you.</p>
+      </header>
+
+      <article>
+        <h2>Let's talk</h2>
+        <p>Whether you have a question, an idea for a new tool, a partnership proposal or a problem to report, your message is always welcome and will be read with attention.</p>
+      </article>
+
+      <article>
+        <h2>Reporting a problem</h2>
+        <p>To help us answer you quickly, please mention:</p>
+        <ul>
+          <li>The name of the tool you were using</li>
+          <li>Your device and browser</li>
+          <li>A short description of what happened</li>
+        </ul>
+      </article>
+
+      <address>
+        <p>Write to us directly at</p>
+        <a class="button" href="mailto:aymane.lamjammal2018@gmail.com">aymane.lamjammal2018@gmail.com</a>
+      </address>
+    </section>
+
+    <!-- Privacy Policy -->
+    <section class="info-page" id="privacy" hidden>
+      <h1>Privacy Policy</h1>
+      <h2>Your files</h2>
+      <p>Files you open with our tools are processed by your browser. They are not uploaded to our servers.</p>
+      <h2>Third party services</h2>
+      <p>Some code libraries are loaded from public content delivery networks. OCR and automatic background removal also download language data or models. Those providers receive standard request details such as your IP address, but not your files.</p>
+      <h2>Cookies</h2>
+      <p>The tools do not set cookies or use analytics.</p>
+      <h2>Questions</h2>
+      <p>You can reach us through the <a href="#contact">contact page</a>.</p>
+    </section>
+
+    <!-- Disclaimer -->
+    <section class="info-page" id="disclaimer" hidden>
+      <h1>Disclaimer</h1>
+      <p>The tools are provided as they are, without any warranty. Conversion results can differ from the original document, so please check every file before you rely on it.</p>
+      <p>Keep a copy of your original files. We are not responsible for any loss caused by the use of this website.</p>
+    </section>
+
+    <!-- Terms and Conditions -->
+    <section class="info-page" id="terms" hidden>
+      <h1>Terms &amp; Conditions</h1>
+      <h2>Use of the service</h2>
+      <p>You may use the tools for free for lawful purposes. Only process documents that you own or have permission to use.</p>
+      <h2>Availability</h2>
+      <p>We may change, add or remove tools at any time without notice.</p>
+      <h2>Liability</h2>
+      <p>You use the website at your own risk, as described in our <a href="#disclaimer">disclaimer</a>.</p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> G-PDFtools. Created by SyntaxAnonyme. All rights reserved.</p>
+    <nav>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact Us</a>
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#disclaimer">Disclaimer</a>
+        <a href="#terms">Terms &amp; Conditions</a>
+    </nav>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
